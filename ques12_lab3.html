@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Job Skills Form</title>
+<style>
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+button{
+  margin-top:10px;
+  padding:6px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Select Skills</h2>
+
+  <form id="f">
+    <label><input type="checkbox" name="skill" value="HTML"> HTML</label><br>
+    <label><input type="checkbox" name="skill" value="CSS"> CSS</label><br>
+    <label><input type="checkbox" name="skill" value="JavaScript"> JavaScript</label><br>
+    <label><input type="checkbox" name="skill" value="Python"> Python</label><br>
+    <label><input type="checkbox" name="skill" value="Java"> Java</label><br>
+
+    <button type="button" onclick="validateSkills()">Submit</button>
+  </form>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function validateSkills(){
+
+  if(!document.getElementById("f").checkValidity()){
+    return;
+  }
+
+  let skills = document.getElementsByName("skill");
+  let selected = [];
+
+  for(let i=0; i<skills.length; i++){
+    if(skills[i].checked){
+      selected.push(skills[i].value);
+    }
+  }
+
+  if(selected.length < 3){
+    document.getElementById("output").innerHTML = "Select at least 3 skills";
+  }else{
+    document.getElementById("output").innerHTML =
+      "Selected Skills: " + selected.join(", ");
+  }
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

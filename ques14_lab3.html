@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Text Styling</title>
+<style>
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#f2f2f2;
+}
+.box{
+  width:350px;
+  margin:40px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+
+.bold{ font-weight:bold; }
+.italic{ font-style:italic; }
+.small{ font-variant:small-caps; }
+
+button{
+  margin:5px;
+  padding:6px 10px;
+}
+
+#msg{
+  margin-top:15px;
+  font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Text Styling</h2>
+
+  <fieldset>
+    <legend>Styles</legend>
+
+    <button onclick="applyStyle('bold')">Bold</button>
+    <button onclick="applyStyle('italic')">Italic</button>
+    <button onclick="applyStyle('small')">Small Caps</button>
+    <button onclick="applyStyle('bold italic small')">All</button>
+    <button onclick="applyStyle('')">Reset</button>
+
+  </fieldset>
+
+  <p id="msg">This is a sample message</p>
+</div>
+
+<script>
+function applyStyle(style){
+  document.getElementById("msg").className = style;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

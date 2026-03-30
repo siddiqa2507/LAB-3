@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Font Customization Tool</title>
+<style>
+body{
+  font-family: Arial;
+  background:#f2f2f2;
+  text-align:center;
+}
+.box{
+  width:350px;
+  margin:40px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+fieldset{
+  margin-bottom:15px;
+}
+#text{
+  margin-top:15px;
+  padding:15px;
+  border:1px solid #ccc;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Font Customization Tool</h2>
+
+  <fieldset>
+    <legend>Customize Text</legend>
+
+    Font Size:
+    <input type="range" id="size" min="10" max="40" value="20" oninput="changeStyle()"><br><br>
+
+    Text Color:
+    <input type="color" id="color" value="#000000" onchange="changeStyle()"><br><br>
+
+    Background Color:
+    <input type="color" id="bg" value="#ffffff" onchange="changeStyle()">
+  </fieldset>
+
+  <p id="text">This is sample text</p>
+</div>
+
+<script>
+function changeStyle(){
+  let s = document.getElementById("size").value;
+  let c = document.getElementById("color").value;
+  let b = document.getElementById("bg").value;
+
+  let t = document.getElementById("text");
+  t.style.fontSize = s + "px";
+  t.style.color = c;
+  t.style.backgroundColor = b;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

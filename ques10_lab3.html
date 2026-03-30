@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkbox Count</title>
+<style>
+body{
+  font-family: Arial;
+  text-align: center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+button{
+  margin-top:10px;
+  padding:6px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Select Subjects</h2>
+
+  <label><input type="checkbox" name="sub" value="Math"> Math</label><br>
+  <label><input type="checkbox" name="sub" value="Physics"> Physics</label><br>
+  <label><input type="checkbox" name="sub" value="Chemistry"> Chemistry</label><br>
+  <label><input type="checkbox" name="sub" value="CS"> CS</label><br>
+
+  <button onclick="show()">Show Selected</button>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function show(){
+  let subjects = document.getElementsByName("sub");
+  let selected = [];
+  let count = 0;
+
+  for(let i=0; i<subjects.length; i++){
+    if(subjects[i].checked){
+      selected.push(subjects[i].value);
+      count++;
+    }
+  }
+
+  document.getElementById("output").innerHTML =
+    "Selected (" + count + "): " + selected.join(", ");
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

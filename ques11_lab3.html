@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Interest</title>
+
+<style>
+body{
+  font-family: Arial;
+  text-align: center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+input,button{
+  padding:8px;
+  margin:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Simple Interest</h2>
+
+  <input type="number" id="p" placeholder="Principal"><br>
+  <input type="number" id="r" placeholder="Rate"><br>
+  <input type="number" id="t" placeholder="Time"><br>
+
+  <button onclick="showSI()">Calculate</button>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function calculateSI(p, r, t){
+  return (p * r * t) / 100;
+}
+
+function showSI(){
+  let p = document.getElementById("p").value;
+  let r = document.getElementById("r").value;
+  let t = document.getElementById("t").value;
+
+  let si = calculateSI(p, r, t);
+
+  document.getElementById("output").innerHTML = "Simple Interest = " + si;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

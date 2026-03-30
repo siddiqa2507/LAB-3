@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area of Rectangle</title>
+
+    <script>
+        function calculateArea() {
+
+            // Integer values
+            var length = 10;
+            var width = 5;
+            var areaInt = length * width;
+
+            // Float values (loose typing)
+            length = 10.5;
+            width = 5.2;
+            var areaFloat = length * width;
+
+            document.getElementById("result").innerHTML =
+                "Area with integers: " + areaInt + "<br>" +
+                "Area with floating values: " + areaFloat;
+        }
+    </script>
+
+</head>
+<body onload="calculateArea()">
+
+<h2>Area of Rectangle</h2>
+
+<p id="result"></p>
+
+</body>
+</html>

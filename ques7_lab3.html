@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Print 1 to N</title>
+<style>
+body{
+  font-family: Arial;
+  text-align: center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+input,button{
+  padding:8px;
+  margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Print Numbers</h2>
+
+  <input type="number" id="n" placeholder="Enter N">
+  <br>
+  <button onclick="printNumbers()">Print</button>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function printNumbers(){
+  let n = document.getElementById("n").value;
+  let i = 1;
+  let result = "";
+
+  while(i <= n){
+    result += i + " ";
+    i++;
+  }
+
+  document.getElementById("output").innerHTML = result;
+}
+</script>
+<p> siddiqa_24BCE2847</p>
+
+</body>
+</html>

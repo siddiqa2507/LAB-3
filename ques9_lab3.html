@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Radio Button Example</title>
+<style>
+body{
+  font-family: Arial;
+  text-align: center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+button{
+  margin-top:10px;
+  padding:6px 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Select Color</h2>
+
+  <label><input type="radio" name="color" value="Red"> Red</label><br>
+  <label><input type="radio" name="color" value="Green"> Green</label><br>
+  <label><input type="radio" name="color" value="Blue"> Blue</label><br>
+
+  <button onclick="showColor()">Show Selected</button>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function showColor(){
+  let colors = document.getElementsByName("color");
+  let result = "";
+
+  for(let i=0; i<colors.length; i++){
+    if(colors[i].checked){
+      result = colors[i].value;
+    }
+  }
+
+  document.getElementById("output").innerHTML = "Selected Color: " + result;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

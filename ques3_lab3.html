@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Generator</title>
+
+    <script>
+        function generateEmail(btn) {
+            var form = btn.form;
+
+            var fname = form.elements["fname"].value;
+            var lname = form.elements["lname"].value;
+
+            var email = fname + "." + lname + "@park.edu";
+
+            document.getElementById("result").innerHTML = "Generated Email: " + email;
+
+            form.reset();
+            form.elements["fname"].focus();
+        }
+    </script>
+
+</head>
+<body>
+
+<h2>Email Address Generator</h2>
+
+<form>
+    First Name: <input type="text" name="fname"><br><br>
+    Last Name: <input type="text" name="lname"><br><br>
+
+    <button type="button" onclick="generateEmail(this)">Generate Email</button>
+</form>
+
+<p id="result"></p>
+<p> siddiqa_24BCE2847</p>
+</body>
+</html>

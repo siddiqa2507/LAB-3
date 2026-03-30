@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Multiplication Table</title>
+<style>
+body{
+  font-family: Arial;
+  text-align: center;
+  background:#f2f2f2;
+}
+.box{
+  background:white;
+  padding:20px;
+  width:300px;
+  margin:50px auto;
+  border-radius:10px;
+}
+input,button{
+  padding:8px;
+  margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Multiplication Table</h2>
+
+  <input type="number" id="num" placeholder="Enter number">
+  <br>
+  <button onclick="table()">Show Table</button>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function table(){
+  let n = document.getElementById("num").value;
+  let i = 1;
+  let result = "";
+
+  do{
+    result += n + " x " + i + " = " + (n*i) + "<br>";
+    i++;
+  }while(i <= 10);
+
+  document.getElementById("output").innerHTML = result;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>

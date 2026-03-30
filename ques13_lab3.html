@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Order Form</title>
+<style>
+body{
+  font-family: Arial;
+  background:#f2f2f2;
+}
+.box{
+  width:350px;
+  margin:40px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+fieldset{
+  margin-bottom:15px;
+}
+button{
+  padding:6px 12px;
+}
+#output{
+  margin-top:15px;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Product Order Form</h2>
+
+  <form>
+    <fieldset>
+      <legend>Fruits</legend>
+      <label><input type="checkbox" value="50" name="item"> Apple - 50</label><br>
+      <label><input type="checkbox" value="30" name="item"> Banana - 30</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Drinks</legend>
+      <label><input type="checkbox" value="20" name="item"> Juice - 20</label><br>
+      <label><input type="checkbox" value="40" name="item"> Coffee - 40</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Snacks</legend>
+      <label><input type="checkbox" value="25" name="item"> Chips - 25</label><br>
+      <label><input type="checkbox" value="35" name="item"> Cookies - 35</label>
+    </fieldset>
+
+    <button type="button" onclick="calculateTotal()">Calculate Total</button>
+  </form>
+
+  <p id="output"></p>
+</div>
+
+<script>
+function calculateTotal(){
+  let items = document.querySelectorAll('input[name="item"]:checked');
+  let total = 0;
+
+  for (let item of items){
+    total += parseFloat(item.value);
+  }
+
+  document.getElementById("output").innerHTML = "Total Price = " + total;
+}
+</script>
+<p>siddiqa_24BCE2847</p>
+</body>
+</html>
